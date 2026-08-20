@@ -1,40 +1,59 @@
-﻿![Tiet Logo](assets/tiet-logo.svg){ .tiet-logo }
+﻿# Distributor Management System
 
-**UCS503: Software Engineering (Project)**  
-**TIET Patiala**
+**Authors:**  
+- Divya Sharma
+- Tanish Garg
+- Gautam Jindal
 
-# The Sum Function in C++
+## Overview
 
-**Author(s)**:
+The Distributor Management System is a software application designed to
+manage distributor-related operations, including products, inventory,
+orders, customers, and distribution activities.
 
-`(RGB)` Raghav B. Venkataramaiyer `<bv.raghav -at-
-thapar -dot- edu>`
+## Problem Statement
 
-This project creates a sum function in c++ as a sample
-to illustrate how to compile a shared library and
-distribute it for use along with the binary.
+Traditional distributor management processes can involve manual data
+entry, disconnected records, and difficulty tracking inventory and
+transactions. This project aims to provide a centralized system for
+managing these operations efficiently.
+
+## Objectives
+
+- Manage distributor and product information
+- Track inventory and stock levels
+- Manage orders and transactions
+- Provide a centralized database
+- Reduce manual data entry
+- Provide an easy-to-use interface
+
+## Features
+
+- Distributor management
+- Product management
+- Inventory management
+- Order management
+- User authentication
+- Dashboard and reporting
+
+## Technology Stack
+
+- **Frontend:** [your frontend technology]
+- **Backend:** [your backend technology]
+- **Database:** [your database]
+- **APIs:** [if applicable]
 
 ## Installation
 
-``` shell
-make -C code
-```
-
-This will create create a folder `dist` in `code`
-folder, with following contents
-
-```
-dist
- +-lib
- |  \-libbvr_math.so
- +-bin
-    \-run
-```
+[Installation instructions will go here.]
 
 ## Usage
 
-``` shell
-cd code
-export LD_LIBRARY_PATH=dist/lib
-./dist/bin/run
-```
+[Instructions for running and using the application.]
+
+## Project Structure
+
+```text
+code/
+├── backend/
+└── frontend/

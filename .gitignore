@@ -466,3 +466,27 @@ TSWLatexianTemp*
 # Uncomment the next line to have this generated file ignored.
 #*Notes.bib
  
+
+
+ # Virtual environments
+venv/
+.venv/
+
+# Environment variables / secrets
+.env
+.env.local
+.env.*.local
+
+# Node.js
+node_modules/
+
+# Next.js
+.next/
+
+# Build output
+out/
+dist/
+
+# IDE
+.vscode/
+.idea/
